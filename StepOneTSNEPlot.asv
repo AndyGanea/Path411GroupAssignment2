@@ -1,0 +1,7 @@
+
+% ------------- 1) Extract expression from celldata_miRNAs_4analysis -------
+celldata_miRNAs_4analysis;     % cell array
+% Layout:
+%   Row 1: ['merged_mir/sample', Sample_1, Sample_2, ..., Sample_N]
+%   Col 1: ['merged_mir/sample'; miRNA_1; miRNA_2; ...]
+%   Block (2:end, 2:end) are numeric values as doubles/strings.

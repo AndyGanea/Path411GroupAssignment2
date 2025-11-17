@@ -1,0 +1,18 @@
+locationLabel = lower(string(tbl_clinical.Location));
+
+isForegut = locationLabel == "foregut";
+isMidgut  = locationLabel == "midgut";
+useIdx = isForegut | isMidgut;
+
+mainDataLocationSubset = mainDataTransposed(useIdx, :);
+locationLabelSubset = locationLabel(useIdx);
+locationLabelSubsetCategorical = categorical(locationLabelSubset, ["foregut","midgut"]);  % response for fscchi2
+
+%% --- Prepare predictors for fscchi2 -------------------------------------
+% fscchi2 requires nonnegative predictors. The normalized data are
+% nonnegative, but to be safe we shift any small negative numerical noise.
+
+minP
+
+
+
